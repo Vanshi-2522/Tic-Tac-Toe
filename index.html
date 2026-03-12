@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Tic Tac Toe</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+
+  <body>
+    <!-- WIN / DRAW POPUP -->
+    <div class="msg-container hide">
+      <p class="msg"></p>
+      <button class="new-btn">Start New Game</button>
+    </div>
+
+    <main>
+      <h1>Tic Tac Toe</h1>
+
+      <!-- TURN -->
+      <h2 class="turn">Player O Turn</h2>
+
+      <!-- TIMER -->
+      <h3 class="timer">Time Left: 30s</h3>
+
+      <!-- SCOREBOARD -->
+      <div class="scoreboard">
+        <div class="score-box">
+          <p>Player O</p>
+          <span id="scoreO">0</span>
+        </div>
+
+        <div class="score-box">
+          <p>Player X</p>
+          <span id="scoreX">0</span>
+        </div>
+      </div>
+
+      <!-- CONTROL BUTTONS -->
+      <div class="controls">
+        <button class="undo">Undo Move</button>
+
+        <button class="reset">Reset Game</button>
+
+        <button class="resetScore">Reset Score</button>
+
+        <button class="new-btn">New Game</button>
+      </div>
+
+      <!-- GAME BOARD -->
+      <div class="container">
+        <div class="game">
+          <button class="box"></button>
+          <button class="box"></button>
+          <button class="box"></button>
+
+          <button class="box"></button>
+          <button class="box"></button>
+          <button class="box"></button>
+
+          <button class="box"></button>
+          <button class="box"></button>
+          <button class="box"></button>
+        </div>
+      </div>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
