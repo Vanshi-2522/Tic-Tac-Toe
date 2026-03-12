@@ -1,0 +1,202 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+/* BACKGROUND */
+
+body {
+  background: linear-gradient(135deg, #1e3c72, #2a5298);
+  color: white;
+  text-align: center;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* MAIN LAYOUT */
+
+main {
+  width: 100%;
+  max-width: 700px;
+}
+
+/* TITLE */
+
+h1 {
+  font-size: 4rem;
+  margin-bottom: 10px;
+}
+
+/* TURN TEXT */
+
+.turn {
+  font-size: 1.6rem;
+  margin-bottom: 5px;
+}
+
+/* TIMER */
+
+.timer {
+  font-size: 1.2rem;
+  margin-bottom: 15px;
+  color: #ffd369;
+}
+
+/* SCOREBOARD */
+
+.scoreboard {
+  display: flex;
+  justify-content: center;
+  gap: 40px;
+  margin-bottom: 20px;
+}
+
+.score-box {
+  background: rgba(255, 255, 255, 0.1);
+  padding: 10px 25px;
+  border-radius: 10px;
+  backdrop-filter: blur(10px);
+}
+
+.score-box p {
+  font-size: 1rem;
+}
+
+.score-box span {
+  font-size: 1.8rem;
+  font-weight: bold;
+}
+
+/* BUTTON CONTROLS */
+
+.controls {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  flex-wrap: wrap;
+  margin-bottom: 25px;
+}
+
+button {
+  padding: 10px 18px;
+  border: none;
+  border-radius: 25px;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+/* BUTTON COLORS */
+
+.undo {
+  background: linear-gradient(45deg, #7b2ff7, #f107a3);
+  color: white;
+}
+
+.reset {
+  background: linear-gradient(45deg, #ff512f, #dd2476);
+  color: white;
+}
+
+.resetScore {
+  background: linear-gradient(45deg, #ff0000, #ff6a00);
+  color: white;
+}
+
+.new-btn {
+  background: linear-gradient(45deg, #00c9ff, #92fe9d);
+  color: black;
+}
+
+/* BUTTON HOVER */
+
+button:hover {
+  transform: scale(1.1);
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3);
+}
+
+/* GAME CONTAINER */
+
+.container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* BOARD */
+
+.game {
+  width: 330px;
+  height: 330px;
+
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 12px;
+
+  padding: 20px;
+  border-radius: 20px;
+
+  background: rgba(255, 255, 255, 0.1);
+  backdrop-filter: blur(10px);
+
+  box-shadow: 0 0 20px rgba(0, 0, 0, 0.3);
+}
+
+/* BOXES */
+
+.box {
+  width: 100%;
+  height: 100px;
+
+  border: none;
+  border-radius: 15px;
+
+  font-size: 3rem;
+  font-weight: bold;
+
+  background: #f5f5f5;
+
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.box:hover {
+  transform: scale(1.05);
+  background: #ffffff;
+}
+
+/* WIN MESSAGE POPUP */
+
+.msg-container {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.6);
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  gap: 20px;
+
+  z-index: 1000;
+}
+
+.msg {
+  font-size: 2rem;
+  background: white;
+  color: black;
+  padding: 25px 45px;
+  border-radius: 15px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.4);
+}
+
+.hide {
+  display: none;
+}
